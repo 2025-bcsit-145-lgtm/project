@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Kindling — notes on slow mornings and small fires</title>
+<meta name="description" content="Kindling is a blog about small daily rituals, slow living, and building habits that actually last — with a habit tracker called The Forge.">
+<meta property="og:title" content="Kindling — notes on slow mornings and small fires">
+<meta property="og:description" content="A blog about small daily rituals and habits that last.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<input type="checkbox" id="themeToggle" class="theme-input">
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand"><span class="ember-dot"></span>Kindling</a>
+    <input type="checkbox" id="navToggle" class="nav-input">
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="habits.html">The Forge</a></li>
+    </ul>
+    <div class="nav-right">
+      <label for="themeToggle" class="theme-toggle" aria-label="Toggle dark and light mode"></label>
+      <label for="navToggle" class="nav-burger" aria-label="Open menu"></label>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <header class="hero container">
+    <div class="eyebrow hero-eyebrow">A blog about staying lit</div>
+    <h1>Small fires, <em>kept</em>. <br>Notes on rituals that last.</h1>
+    <p class="lede">Kindling is a journal about the tiny, repeatable things — the five-minute rituals, the slow mornings, the habits that survive a bad week. Start a streak of your own in <a href="habits.html">The&nbsp;Forge</a>.</p>
+    <div class="hero-actions">
+      <a href="#latest" class="btn btn-primary">Read the latest</a>
+      <a href="habits.html" class="btn btn-ghost">Open The Forge</a>
+    </div>
+  </header>
+
+  <section class="section container" aria-label="From the archive">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">From the archive</div>
+        <h2>A few frames from the fire</h2>
+      </div>
+    </div>
+
+    <div class="slider">
+      <input type="radio" name="slide" id="slide1" class="slide-input" checked>
+      <input type="radio" name="slide" id="slide2" class="slide-input">
+      <input type="radio" name="slide" id="slide3" class="slide-input">
+      <input type="radio" name="slide" id="slide4" class="slide-input">
+
+      <div class="slider-track" id="sliderTrack">
+        <div class="slider-slide">
+          <img src="https://picsum.photos/seed/kindling-slide1/1200/650" alt="A cast iron kettle warming on a wood stove">
+          <label for="slide4" class="slider-btn slider-prev" aria-label="Previous slide">‹</label>
+          <label for="slide2" class="slider-btn slider-next" aria-label="Next slide">›</label>
+          <div class="slider-caption">01 — the kettle, most winter mornings</div>
+        </div>
+        <div class="slider-slide">
+          <img src="https://picsum.photos/seed/kindling-slide2/1200/650" alt="A notebook and pen on a wooden desk at dawn">
+          <label for="slide1" class="slider-btn slider-prev" aria-label="Previous slide">‹</label>
+          <label for="slide3" class="slider-btn slider-next" aria-label="Next slide">›</label>
+          <div class="slider-caption">02 — the notebook where the streaks started</div>
+        </div>
+        <div class="slider-slide">
+          <img src="https://picsum.photos/seed/kindling-slide3/1200/650" alt="Embers glowing in a dark fireplace">
+          <label for="slide2" class="slider-btn slider-prev" aria-label="Previous slide">‹</label>
+          <label for="slide4" class="slider-btn slider-next" aria-label="Next slide">›</label>
+          <div class="slider-caption">03 — kindling, doing its one job</div>
+        </div>
+        <div class="slider-slide">
+          <img src="https://picsum.photos/seed/kindling-slide4/1200/650" alt="Hands holding a warm ceramic mug">
+          <label for="slide3" class="slider-btn slider-prev" aria-label="Previous slide">‹</label>
+          <label for="slide1" class="slider-btn slider-next" aria-label="Next slide">›</label>
+          <div class="slider-caption">04 — the pause before the day starts</div>
+        </div>
+      </div>
+
+      <div class="slider-dots" id="sliderDots">
+        <label for="slide1" aria-label="Go to slide 1"></label>
+        <label for="slide2" aria-label="Go to slide 2"></label>
+        <label for="slide3" aria-label="Go to slide 3"></label>
+        <label for="slide4" aria-label="Go to slide 4"></label>
+      </div>
+    </div>
+  </section>
+
+  <div class="parallax-banner">
+    <blockquote>
+      "You don't need an hour of stillness. You need ninety seconds you'll actually repeat tomorrow."
+      <cite>— from the archive, June 2026</cite>
+    </blockquote>
+  </div>
+
+  <section class="section container" id="latest" aria-label="Latest posts">
+    <input type="radio" name="sortmode" id="sortNewest" class="sort-input" checked>
+    <input type="radio" name="sortmode" id="sortOldest" class="sort-input">
+    <input type="radio" name="sortmode" id="sortCategory" class="sort-input">
+
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">The journal</div>
+        <h2>Latest posts</h2>
+        <p>Six posts from the archive — sort them however suits your mood.</p>
+      </div>
+      <div class="sort-bar">
+        <span>Sort</span>
+        <div class="sort-pills">
+          <label for="sortNewest">Newest</label>
+          <label for="sortOldest">Oldest</label>
+          <label for="sortCategory">Category</label>
+        </div>
+      </div>
+    </div>
+
+    <div class="post-grid" id="postGrid">
+      <article class="post-card">
+        <img class="thumb" src="https://picsum.photos/seed/kindling-fire/640/480" alt="Kettle warming on a fire" loading="lazy">
+        <div class="body">
+          <span class="cat">Rituals</span>
+          <h3>The five-minute fire: why small rituals stick</h3>
+          <p class="excerpt">You don't need an hour of stillness. You need ninety seconds you'll actually repeat tomorrow.</p>
+          <time datetime="2026-07-18">Jul 18, 2026</time>
+        </div>
+      </article>
+      <article class="post-card">
+        <img class="thumb" src="https://picsum.photos/seed/kindling-sunday/640/480" alt="A slow Sunday morning scene" loading="lazy">
+        <div class="body">
+          <span class="cat">Journal</span>
+          <h3>Notes from a slow Sunday</h3>
+          <p class="excerpt">Bread proofing on the counter, a window cracked for the smell of rain, nothing on the calendar.</p>
+          <time datetime="2026-07-10">Jul 10, 2026</time>
+        </div>
+      </article>
+      <article class="post-card">
+        <img class="thumb" src="https://picsum.photos/seed/kindling-woodstove/640/480" alt="A wood stove" loading="lazy">
+        <div class="body">
+          <span class="cat">Craft</span>
+          <h3>What I learned tending an actual fire for a year</h3>
+          <p class="excerpt">Wood stoves don't reward intensity. They reward consistency — which is the whole point of this blog.</p>
+          <time datetime="2026-06-29">Jun 29, 2026</time>
+        </div>
+      </article>
+      <article class="post-card">
+        <img class="thumb" src="https://picsum.photos/seed/kindling-streak/640/480" alt="A streak counter notebook" loading="lazy">
+        <div class="body">
+          <span class="cat">Rituals</span>
+          <h3>The habit I finally kept after eleven failed attempts</h3>
+          <p class="excerpt">It wasn't willpower that fixed it. It was making the streak visible.</p>
+          <time datetime="2026-06-14">Jun 14, 2026</time>
+        </div>
+      </article>
+      <article class="post-card">
+        <img class="thumb" src="https://picsum.photos/seed/kindling-lessbetter/640/480" alt="A minimal desk setup" loading="lazy">
+        <div class="body">
+          <span class="cat">Journal</span>
+          <h3>A field guide to doing less, better</h3>
+          <p class="excerpt">Cutting my task list in half didn't slow me down. It's the only thing that ever sped me up.</p>
+          <time datetime="2026-05-30">May 30, 2026</time>
+        </div>
+      </article>
+      <article class="post-card">
+        <img class="thumb" src="https://picsum.photos/seed/kindling-monday/640/480" alt="A calm Monday morning" loading="lazy">
+        <div class="body">
+          <span class="cat">Craft</span>
+          <h3>Building a morning that survives contact with Monday</h3>
+          <p class="excerpt">Most morning routines die the first time you oversleep. Here's the version that doesn't.</p>
+          <time datetime="2026-05-12">May 12, 2026</time>
+        </div>
+      </article>
+    </div>
+  </section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <a href="index.html" class="brand"><span class="ember-dot"></span>Kindling</a>
+      <ul class="footer-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="habits.html">The Forge</a></li>
+      </ul>
+    </div>
+    <div class="footer-note">© 2026 Kindling. Built with HTML &amp; CSS — one small script keeps the theme toggle remembered, and another runs The Forge.</div>
+  </div>
+</footer>
+
+<script src="js/theme.js"></script>
+</body>
+</html>

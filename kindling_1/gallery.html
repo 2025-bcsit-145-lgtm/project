@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Gallery — Kindling</title>
+<meta name="description" content="A photo gallery of small fires, slow mornings, and the spaces where habits happen.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<input type="checkbox" id="themeToggle" class="theme-input">
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand"><span class="ember-dot"></span>Kindling</a>
+    <input type="checkbox" id="navToggle" class="nav-input">
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html" class="active">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="habits.html">The Forge</a></li>
+    </ul>
+    <div class="nav-right">
+      <label for="themeToggle" class="theme-toggle" aria-label="Toggle dark and light mode"></label>
+      <label for="navToggle" class="nav-burger" aria-label="Open menu"></label>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <header class="hero container" style="padding-bottom:20px;">
+    <div class="eyebrow hero-eyebrow">Gallery</div>
+    <h1 style="font-size:clamp(32px,5vw,48px); max-width:20ch;">Small fires, photographed.</h1>
+    <p class="lede">Click any photo to see it larger, then use the on-screen arrows to move between them.</p>
+  </header>
+
+  <section class="section container">
+    <div class="gallery-grid">
+      <a href="#lb1" class="gallery-item">
+        <img src="https://picsum.photos/seed/kindling-g1/500/500" alt="Kettle on a wood stove">
+        <div class="gallery-overlay"><span>The kettle, five minutes after waking</span></div>
+      </a>
+      <a href="#lb2" class="gallery-item">
+        <img src="https://picsum.photos/seed/kindling-g2/500/500" alt="Notebook and coffee on a table">
+        <div class="gallery-overlay"><span>Notebook, first coffee, no plan yet</span></div>
+      </a>
+      <a href="#lb3" class="gallery-item">
+        <img src="https://picsum.photos/seed/kindling-g3/500/500" alt="Dough proofing in a bowl">
+        <div class="gallery-overlay"><span>Bread proofing on the counter</span></div>
+      </a>
+      <a href="#lb4" class="gallery-item">
+        <img src="https://picsum.photos/seed/kindling-g4/500/500" alt="A stacked woodpile">
+        <div class="gallery-overlay"><span>The woodpile, restocked</span></div>
+      </a>
+      <a href="#lb5" class="gallery-item">
+        <img src="https://picsum.photos/seed/kindling-g5/500/500" alt="Glowing embers in a fireplace">
+        <div class="gallery-overlay"><span>Embers, just before bed</span></div>
+      </a>
+      <a href="#lb6" class="gallery-item">
+        <img src="https://picsum.photos/seed/kindling-g6/500/500" alt="Rain on a window pane">
+        <div class="gallery-overlay"><span>Rain on the window, a rest day</span></div>
+      </a>
+      <a href="#lb7" class="gallery-item">
+        <img src="https://picsum.photos/seed/kindling-g7/500/500" alt="A sunlit writing desk">
+        <div class="gallery-overlay"><span>The desk, mid-afternoon light</span></div>
+      </a>
+      <a href="#lb8" class="gallery-item">
+        <img src="https://picsum.photos/seed/kindling-g8/500/500" alt="A cup of tea on a windowsill">
+        <div class="gallery-overlay"><span>Tea, the day's second small ritual</span></div>
+      </a>
+    </div>
+  </section>
+</main>
+
+<!-- Lightbox panels: one per photo, shown via :target. Close = href="#",
+     prev/next = href to the neighbouring panel id. No JS. -->
+<div class="lightbox" id="lb1">
+  <a href="#" class="lightbox-close" aria-label="Close">✕</a>
+  <a href="#lb8" class="lightbox-nav prev" aria-label="Previous photo">‹</a>
+  <div class="lightbox-inner">
+    <img src="https://picsum.photos/seed/kindling-g1/1000/750" alt="Kettle on a wood stove">
+    <p class="lightbox-caption">The kettle, five minutes after waking</p>
+  </div>
+  <a href="#lb2" class="lightbox-nav next" aria-label="Next photo">›</a>
+</div>
+<div class="lightbox" id="lb2">
+  <a href="#" class="lightbox-close" aria-label="Close">✕</a>
+  <a href="#lb1" class="lightbox-nav prev" aria-label="Previous photo">‹</a>
+  <div class="lightbox-inner">
+    <img src="https://picsum.photos/seed/kindling-g2/1000/750" alt="Notebook and coffee on a table">
+    <p class="lightbox-caption">Notebook, first coffee, no plan yet</p>
+  </div>
+  <a href="#lb3" class="lightbox-nav next" aria-label="Next photo">›</a>
+</div>
+<div class="lightbox" id="lb3">
+  <a href="#" class="lightbox-close" aria-label="Close">✕</a>
+  <a href="#lb2" class="lightbox-nav prev" aria-label="Previous photo">‹</a>
+  <div class="lightbox-inner">
+    <img src="https://picsum.photos/seed/kindling-g3/1000/750" alt="Dough proofing in a bowl">
+    <p class="lightbox-caption">Bread proofing on the counter</p>
+  </div>
+  <a href="#lb4" class="lightbox-nav next" aria-label="Next photo">›</a>
+</div>
+<div class="lightbox" id="lb4">
+  <a href="#" class="lightbox-close" aria-label="Close">✕</a>
+  <a href="#lb3" class="lightbox-nav prev" aria-label="Previous photo">‹</a>
+  <div class="lightbox-inner">
+    <img src="https://picsum.photos/seed/kindling-g4/1000/750" alt="A stacked woodpile">
+    <p class="lightbox-caption">The woodpile, restocked</p>
+  </div>
+  <a href="#lb5" class="lightbox-nav next" aria-label="Next photo">›</a>
+</div>
+<div class="lightbox" id="lb5">
+  <a href="#" class="lightbox-close" aria-label="Close">✕</a>
+  <a href="#lb4" class="lightbox-nav prev" aria-label="Previous photo">‹</a>
+  <div class="lightbox-inner">
+    <img src="https://picsum.photos/seed/kindling-g5/1000/750" alt="Glowing embers in a fireplace">
+    <p class="lightbox-caption">Embers, just before bed</p>
+  </div>
+  <a href="#lb6" class="lightbox-nav next" aria-label="Next photo">›</a>
+</div>
+<div class="lightbox" id="lb6">
+  <a href="#" class="lightbox-close" aria-label="Close">✕</a>
+  <a href="#lb5" class="lightbox-nav prev" aria-label="Previous photo">‹</a>
+  <div class="lightbox-inner">
+    <img src="https://picsum.photos/seed/kindling-g6/1000/750" alt="Rain on a window pane">
+    <p class="lightbox-caption">Rain on the window, a rest day</p>
+  </div>
+  <a href="#lb7" class="lightbox-nav next" aria-label="Next photo">›</a>
+</div>
+<div class="lightbox" id="lb7">
+  <a href="#" class="lightbox-close" aria-label="Close">✕</a>
+  <a href="#lb6" class="lightbox-nav prev" aria-label="Previous photo">‹</a>
+  <div class="lightbox-inner">
+    <img src="https://picsum.photos/seed/kindling-g7/1000/750" alt="A sunlit writing desk">
+    <p class="lightbox-caption">The desk, mid-afternoon light</p>
+  </div>
+  <a href="#lb8" class="lightbox-nav next" aria-label="Next photo">›</a>
+</div>
+<div class="lightbox" id="lb8">
+  <a href="#" class="lightbox-close" aria-label="Close">✕</a>
+  <a href="#lb7" class="lightbox-nav prev" aria-label="Previous photo">‹</a>
+  <div class="lightbox-inner">
+    <img src="https://picsum.photos/seed/kindling-g8/1000/750" alt="A cup of tea on a windowsill">
+    <p class="lightbox-caption">Tea, the day's second small ritual</p>
+  </div>
+  <a href="#lb1" class="lightbox-nav next" aria-label="Next photo">›</a>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <a href="index.html" class="brand"><span class="ember-dot"></span>Kindling</a>
+      <ul class="footer-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="habits.html">The Forge</a></li>
+      </ul>
+    </div>
+    <div class="footer-note">© 2026 Kindling. Built with HTML &amp; CSS — one small script keeps the theme toggle remembered, and another runs The Forge.</div>
+  </div>
+</footer>
+
+<script src="js/theme.js"></script>
+</body>
+</html>

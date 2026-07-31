@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Contact — Kindling</title>
+<meta name="description" content="Get in touch with Kindling — send a message, leave feedback, or schedule a chat.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<input type="checkbox" id="themeToggle" class="theme-input">
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand"><span class="ember-dot"></span>Kindling</a>
+    <input type="checkbox" id="navToggle" class="nav-input">
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li><a href="habits.html">The Forge</a></li>
+    </ul>
+    <div class="nav-right">
+      <label for="themeToggle" class="theme-toggle" aria-label="Toggle dark and light mode"></label>
+      <label for="navToggle" class="nav-burger" aria-label="Open menu"></label>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <header class="hero container" style="padding-bottom:20px;">
+    <div class="eyebrow hero-eyebrow">Contact</div>
+    <h1 style="font-size:clamp(32px,5vw,48px); max-width:20ch;">Say hello, or tell me what's not working.</h1>
+  </header>
+
+  <section class="section container">
+    <div class="contact-grid">
+      <div>
+        <form class="form-card" id="contactForm" action="#c-sent">
+          <h3 style="margin-top:0;">Send a message</h3>
+          <div class="field">
+            <label for="cName">Name</label>
+            <input type="text" id="cName" name="name" placeholder=" " required minlength="2">
+            <div class="hint">At least 2 characters.</div>
+          </div>
+          <div class="field">
+            <label for="cEmail">Email</label>
+            <input type="email" id="cEmail" name="email" placeholder=" " required>
+            <div class="hint">We'll only use this to reply.</div>
+          </div>
+          <div class="field">
+            <label for="cSubject">Subject</label>
+            <select id="cSubject" name="subject">
+              <option>General hello</option>
+              <option>Feedback on a post</option>
+              <option>Something's broken</option>
+              <option>Collaboration idea</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cMessage">Message</label>
+            <textarea id="cMessage" name="message" placeholder=" " required minlength="12"></textarea>
+            <div class="hint">At least 12 characters.</div>
+          </div>
+          <button type="submit" class="btn btn-primary">Send message</button>
+        </form>
+        <div class="form-success" id="c-sent">Thanks — I'll write back within a few days.</div>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:20px;">
+        <div class="info-card">
+          <h3>Reach me directly</h3>
+          <div class="info-row"><b>Email</b> hello@kindling.example</div>
+          <div class="info-row"><b>Based in</b> a small kitchen with a wood stove</div>
+          <div class="info-row"><b>Reply time</b> a few days, usually</div>
+        </div>
+
+        <div>
+          <form class="info-card" id="scheduleForm" action="#s-sent">
+            <h3 style="margin-top:0;">Schedule a chat</h3>
+            <p style="font-size:14px; margin-bottom:14px;">Prefer to talk it through? Pick a date and I'll follow up with times.</p>
+            <div class="field-row">
+              <div class="field">
+                <label for="schedDate">Date</label>
+                <input type="date" id="schedDate" name="date" required min="2026-07-30">
+                <div class="hint">Today or later.</div>
+              </div>
+              <div class="field">
+                <label for="schedTime">Preferred time</label>
+                <input type="time" id="schedTime" name="time">
+              </div>
+            </div>
+            <button type="submit" class="btn btn-ghost">Request a time</button>
+          </form>
+          <div class="form-success" id="s-sent">Chat requested — I'll confirm a time by email.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section container" aria-label="Feedback">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Quick feedback</div>
+        <h2>Rate today's read</h2>
+      </div>
+    </div>
+    <form class="form-card" id="feedbackForm" action="#f-sent" style="max-width:480px;">
+      <div class="field">
+        <label>How useful was today's post?</label>
+        <div class="stars">
+          <input type="radio" class="star-input" name="rating" id="star5" value="5"><label for="star5" aria-label="5 stars">★</label>
+          <input type="radio" class="star-input" name="rating" id="star4" value="4"><label for="star4" aria-label="4 stars">★</label>
+          <input type="radio" class="star-input" name="rating" id="star3" value="3"><label for="star3" aria-label="3 stars">★</label>
+          <input type="radio" class="star-input" name="rating" id="star2" value="2"><label for="star2" aria-label="2 stars">★</label>
+          <input type="radio" class="star-input" name="rating" id="star1" value="1"><label for="star1" aria-label="1 star">★</label>
+        </div>
+      </div>
+      <div class="field">
+        <label for="fComment">Anything else? (optional)</label>
+        <textarea id="fComment" name="comment" placeholder="Optional comment"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Submit feedback</button>
+    </form>
+    <div class="form-success" id="f-sent" style="max-width:480px;">Thanks for the feedback!</div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <a href="index.html" class="brand"><span class="ember-dot"></span>Kindling</a>
+      <ul class="footer-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="habits.html">The Forge</a></li>
+      </ul>
+    </div>
+    <div class="footer-note">© 2026 Kindling. Built with HTML &amp; CSS — one small script keeps the theme toggle remembered, and another runs The Forge.</div>
+  </div>
+</footer>
+
+<script src="js/theme.js"></script>
+</body>
+</html>

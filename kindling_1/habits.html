@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>The Forge — Kindling</title>
+<meta name="description" content="The Forge is Kindling's habit tracker — keep a daily streak going for the rituals that matter to you.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<input type="checkbox" id="themeToggle" class="theme-input">
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand"><span class="ember-dot"></span>Kindling</a>
+    <input type="checkbox" id="navToggle" class="nav-input">
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="habits.html" class="active">The Forge</a></li>
+    </ul>
+    <div class="nav-right">
+      <label for="themeToggle" class="theme-toggle" aria-label="Toggle dark and light mode"></label>
+      <label for="navToggle" class="nav-burger" aria-label="Open menu"></label>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <header class="hero container" style="padding-bottom:10px;">
+    <div class="eyebrow hero-eyebrow">The Forge</div>
+    <h1 style="font-size:clamp(32px,6vw,50px);">One day at a time.</h1>
+    <p class="lede forge-intro">Tap the + each day you keep a habit. Skip a day and the streak resets — start forging again. Everything here is saved in your browser only. This is the one part of Kindling that genuinely needs JavaScript — adding your own habits and remembering streaks can't be done with CSS alone.</p>
+  </header>
+
+  <section class="section container" style="padding-top:10px;">
+    <form class="add-form" id="addForm">
+      <input type="text" id="habitInput" placeholder="Name a habit to start forging…" maxlength="60" autocomplete="off">
+      <button type="submit">Forge it</button>
+    </form>
+
+    <div class="habits" id="habitsList"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <a href="index.html" class="brand"><span class="ember-dot"></span>Kindling</a>
+      <ul class="footer-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="habits.html">The Forge</a></li>
+      </ul>
+    </div>
+    <div class="footer-note">© 2026 Kindling. Built with HTML &amp; CSS — one small script keeps the theme toggle remembered, and another runs The Forge.</div>
+  </div>
+</footer>
+
+<script src="js/theme.js"></script>
+<script src="js/habits.js"></script>
+</body>
+</html>
